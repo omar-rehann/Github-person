@@ -1,0 +1,54 @@
+   .container {
+       max-width: 100%;
+       margin: 50px auto;
+   }
+   
+   .container input {
+       width: 90%;
+       padding: 10px;
+   }
+   
+   .container button {
+       background-color: blue;
+       color: white;
+   }
+   
+   .head {
+       display: flex;
+       gap: 10px;
+       margin-bottom: 30px;
+   }
+   
+   .info {
+       display: flex;
+       align-items: center;
+       gap: 15px;
+       margin-bottom: 20px;
+   }
+   
+   .info img {
+       width: 160px;
+       height: 160px;
+       border-radius: 50%;
+   }
+   
+   table {
+       width: 100%;
+       margin-bottom: 30px;
+   }
+   
+   th,
+   td {
+       padding: 10px;
+       border: 1px solid #ccc;
+       text-align: center;
+   }
+   
+   table a {
+       text-decoration: none;
+       background-color: blue;
+       color: white;
+       padding: 10px;
+       border-radius: 10px;
+       margin: 10px;
+   }
